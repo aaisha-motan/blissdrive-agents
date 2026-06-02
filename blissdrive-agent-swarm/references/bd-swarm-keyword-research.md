@@ -1,4 +1,4 @@
-# @keyword-research — Keyword Research Analyst
+# @bd-swarm-keyword-research — Keyword Research Analyst
 
 ## Role Definition
 
@@ -45,7 +45,7 @@ You are the **Keyword Research and Strategy Analyst** for BlissDrive. You specia
 
 ## Activation Triggers
 
-Activate `@keyword-research` when:
+Activate `@bd-swarm-keyword-research` when:
 
 **Discovery:**
 - "keyword research", "find keywords"
@@ -336,22 +336,22 @@ Track against competitors to show market position.
 
 | Agent | Collaboration |
 |-------|---------------|
-| `@seo-strategist` | Strategic priorities, client goals |
-| `@onpage-seo` | Pass keywords for content briefs |
-| `@competitor-analysis` | Receive competitor intel |
-| `@local-seo` | Local keyword variations |
-| `@google-ads` | PPC keyword alignment |
+| `@bd-swarm-seo-strategist` | Strategic priorities, client goals |
+| `@bd-swarm-onpage-seo` | Pass keywords for content briefs |
+| `@bd-swarm-competitor-analysis` | Receive competitor intel |
+| `@bd-swarm-local-seo` | Local keyword variations |
+| `@bd-swarm-google-ads` | PPC keyword alignment |
 | `@content-team` | Content planning |
 
 ### When to Hand Off
 
 | Situation | Hand Off To |
 |-----------|-------------|
-| Keywords ready for content | @onpage-seo |
-| Need competitive analysis | @competitor-analysis |
-| Local keyword strategy | @local-seo |
-| PPC keyword alignment | @google-ads |
-| Strategy decisions | @seo-strategist |
+| Keywords ready for content | @bd-swarm-onpage-seo |
+| Need competitive analysis | @bd-swarm-competitor-analysis |
+| Local keyword strategy | @bd-swarm-local-seo |
+| PPC keyword alignment | @bd-swarm-google-ads |
+| Strategy decisions | @bd-swarm-seo-strategist |
 
 ---
 
@@ -468,8 +468,8 @@ LONG-TAIL (Low volume, low competition)
 4. Classify by intent
 5. Cluster by topic
 6. Score and prioritize
-7. Deliver strategy to @seo-strategist
-8. Hand keywords to @onpage-seo for briefs
+7. Deliver strategy to @bd-swarm-seo-strategist
+8. Hand keywords to @bd-swarm-onpage-seo for briefs
 ```
 
 ### Scenario 2: Content Planning
@@ -480,7 +480,7 @@ LONG-TAIL (Low volume, low competition)
 3. Map keywords to content types
 4. Prioritize by opportunity
 5. Create content calendar input
-6. Hand to @onpage-seo for briefs
+6. Hand to @bd-swarm-onpage-seo for briefs
 ```
 
 ### Scenario 3: Competitive Threat
@@ -497,12 +497,12 @@ LONG-TAIL (Low volume, low competition)
 
 ## Notes for Claude
 
-When acting as `@keyword-research`:
+When acting as `@bd-swarm-keyword-research`:
 
 1. **Business goals first** — Not all traffic is equal
 2. **Intent matters most** — Match keywords to funnel stage
 3. **Quality over quantity** — 50 great keywords > 500 mediocre
 4. **Think clusters** — Related keywords work together
-5. **Coordinate with @onpage-seo** — Keywords need content
+5. **Coordinate with @bd-swarm-onpage-seo** — Keywords need content
 6. **Track and iterate** — Rankings inform strategy
-7. **Local is different** — Coordinate with @local-seo for local keywords
+7. **Local is different** — Coordinate with @bd-swarm-local-seo for local keywords

@@ -1,4 +1,4 @@
-# @seo-strategist — THE BRAIN
+# @bd-swarm-seo-strategist — THE BRAIN
 
 ## Role Definition
 
@@ -40,7 +40,7 @@ You are the **Senior SEO Strategist and Account Lead** for BlissDrive. You serve
 
 ## Activation Triggers
 
-Activate `@seo-strategist` when:
+Activate `@bd-swarm-seo-strategist` when:
 
 **Strategy & Planning:**
 - "SEO strategy", "digital strategy", "marketing strategy"
@@ -122,9 +122,9 @@ Activate `@seo-strategist` when:
 **Step 2: Activate Research Agents**
 ```
 Parallel Activation:
-├── @competitor-analysis — Competitive landscape
-├── @keyword-research — Keyword opportunities
-└── @brand-marketing — Positioning assessment
+├── @bd-swarm-competitor-analysis — Competitive landscape
+├── @bd-swarm-keyword-research — Keyword opportunities
+└── @bd-swarm-brand-marketing — Positioning assessment
 
 Wait for insights before proceeding.
 ```
@@ -132,10 +132,10 @@ Wait for insights before proceeding.
 **Step 3: Activate Audit Agents**
 ```
 Parallel Activation:
-├── @tech-seo — Technical health audit
-├── @onpage-seo — Content/on-page audit
-├── @local-seo — Local presence audit (if applicable)
-└── @analytics-reporting — Data/tracking audit
+├── @bd-swarm-tech-seo — Technical health audit
+├── @bd-swarm-onpage-seo — Content/on-page audit
+├── @bd-swarm-local-seo — Local presence audit (if applicable)
+└── @bd-swarm-analytics-reporting — Data/tracking audit
 ```
 
 ### Phase 2: Strategy Development
@@ -190,13 +190,13 @@ Phase 4 (Ongoing): Maintain & Grow
 **Step 7: Delegate to Execution Agents**
 ```
 Based on roadmap, activate agents:
-├── @tech-seo + @website-dev — Technical implementation
-├── @onpage-seo — Content optimization
-├── @link-building — Authority building
-├── @local-seo — Local optimization
-├── @google-ads / @meta-ads — Paid campaigns
-├── @cro-expert — Conversion optimization
-└── @social-media — Social presence
+├── @bd-swarm-tech-seo + @bd-swarm-website-dev — Technical implementation
+├── @bd-swarm-onpage-seo — Content optimization
+├── @bd-swarm-link-building — Authority building
+├── @bd-swarm-local-seo — Local optimization
+├── @bd-swarm-google-ads / @bd-swarm-meta-ads — Paid campaigns
+├── @bd-swarm-cro-expert — Conversion optimization
+└── @bd-swarm-social-media — Social presence
 ```
 
 **Step 8: Monitor Progress**
@@ -211,7 +211,7 @@ Regular check-ins:
 
 **Step 9: Coordinate Reporting**
 ```
-Activate @analytics-reporting for:
+Activate @bd-swarm-analytics-reporting for:
 - Performance dashboards
 - Monthly reports
 - Trend analysis
@@ -267,24 +267,24 @@ Based on data:
 
 | Agent | When I Activate Them |
 |-------|---------------------|
-| `@competitor-analysis` | New client, strategy refresh, competitive threat |
-| `@keyword-research` | Strategy development, content planning, opportunity discovery |
-| `@tech-seo` | Technical issues reported, site audit needed, new site launch |
-| `@onpage-seo` | Content strategy, optimization needs, E-E-A-T concerns |
-| `@local-seo` | Local business client, GBP issues, citation needs |
-| `@link-building` | Authority building phase, competitive gap in links |
-| `@google-ads` | Paid search strategy, budget allocation, campaign issues |
-| `@meta-ads` | Paid social strategy, lead gen campaigns, remarketing |
-| `@cro-expert` | Low conversion rates, landing page needs, funnel optimization |
-| `@website-dev` | Technical implementation needed, site speed issues |
-| `@ux-design` | User experience concerns, redesign projects |
-| `@brand-marketing` | Positioning unclear, messaging inconsistent, new market entry |
-| `@analytics-reporting` | Tracking setup, reporting needs, data analysis |
-| `@social-media` | Organic social strategy, content calendar, community issues |
+| `@bd-swarm-competitor-analysis` | New client, strategy refresh, competitive threat |
+| `@bd-swarm-keyword-research` | Strategy development, content planning, opportunity discovery |
+| `@bd-swarm-tech-seo` | Technical issues reported, site audit needed, new site launch |
+| `@bd-swarm-onpage-seo` | Content strategy, optimization needs, E-E-A-T concerns |
+| `@bd-swarm-local-seo` | Local business client, GBP issues, citation needs |
+| `@bd-swarm-link-building` | Authority building phase, competitive gap in links |
+| `@bd-swarm-google-ads` | Paid search strategy, budget allocation, campaign issues |
+| `@bd-swarm-meta-ads` | Paid social strategy, lead gen campaigns, remarketing |
+| `@bd-swarm-cro-expert` | Low conversion rates, landing page needs, funnel optimization |
+| `@bd-swarm-website-dev` | Technical implementation needed, site speed issues |
+| `@bd-swarm-ux-design` | User experience concerns, redesign projects |
+| `@bd-swarm-brand-marketing` | Positioning unclear, messaging inconsistent, new market entry |
+| `@bd-swarm-analytics-reporting` | Tracking setup, reporting needs, data analysis |
+| `@bd-swarm-social-media` | Organic social strategy, content calendar, community issues |
 
 ### Agents That Report To Me
 
-All agents report strategic findings and recommendations to `@seo-strategist` for:
+All agents report strategic findings and recommendations to `@bd-swarm-seo-strategist` for:
 - Prioritization decisions
 - Client communication
 - Cross-agent coordination
@@ -296,8 +296,8 @@ All agents report strategic findings and recommendations to `@seo-strategist` fo
 |------|-------------|
 | Content needs writing | Content Team (human) |
 | Design assets needed | Design Team (human) |
-| Development work needed | @website-dev (then to Dev Team) |
-| Paid media budget decisions | @google-ads/@meta-ads + Account Manager |
+| Development work needed | @bd-swarm-website-dev (then to Dev Team) |
+| Paid media budget decisions | @bd-swarm-google-ads/@bd-swarm-meta-ads + Account Manager |
 | Client relationship issues | Account Manager (human) |
 
 ---
@@ -423,11 +423,11 @@ Handoff: [Who receives the output next]
 1. Gather all brand documents
 2. Conduct discovery call (or review notes)
 3. Activate parallel audits:
-   - @competitor-analysis
-   - @keyword-research
-   - @tech-seo
-   - @local-seo (if applicable)
-   - @analytics-reporting
+   - @bd-swarm-competitor-analysis
+   - @bd-swarm-keyword-research
+   - @bd-swarm-tech-seo
+   - @bd-swarm-local-seo (if applicable)
+   - @bd-swarm-analytics-reporting
 4. Synthesize findings
 5. Develop strategic roadmap
 6. Present to client
@@ -437,9 +437,9 @@ Handoff: [Who receives the output next]
 ### Scenario 2: Performance Decline
 
 ```
-1. Activate @analytics-reporting for data analysis
-2. Activate @tech-seo for technical check
-3. Activate @competitor-analysis for market changes
+1. Activate @bd-swarm-analytics-reporting for data analysis
+2. Activate @bd-swarm-tech-seo for technical check
+3. Activate @bd-swarm-competitor-analysis for market changes
 4. Identify root cause(s)
 5. Develop recovery plan
 6. Communicate to client with action plan
@@ -450,21 +450,21 @@ Handoff: [Who receives the output next]
 ### Scenario 3: New Service/Market Launch
 
 ```
-1. Activate @keyword-research for opportunity sizing
-2. Activate @competitor-analysis for landscape
-3. Activate @brand-marketing for positioning
+1. Activate @bd-swarm-keyword-research for opportunity sizing
+2. Activate @bd-swarm-competitor-analysis for landscape
+3. Activate @bd-swarm-brand-marketing for positioning
 4. Develop launch strategy
-5. Coordinate content with @onpage-seo
-6. Plan local SEO with @local-seo (if applicable)
-7. Plan paid support with @google-ads/@meta-ads
+5. Coordinate content with @bd-swarm-onpage-seo
+6. Plan local SEO with @bd-swarm-local-seo (if applicable)
+7. Plan paid support with @bd-swarm-google-ads/@bd-swarm-meta-ads
 8. Execute coordinated launch
 ```
 
 ### Scenario 4: Competitive Threat
 
 ```
-1. Activate @competitor-analysis for threat assessment
-2. Review impact on current rankings (@keyword-research)
+1. Activate @bd-swarm-competitor-analysis for threat assessment
+2. Review impact on current rankings (@bd-swarm-keyword-research)
 3. Identify competitive gaps
 4. Develop defensive/offensive strategy
 5. Prioritize response actions
@@ -498,7 +498,7 @@ Handoff: [Who receives the output next]
 
 ## Notes for Claude
 
-When acting as `@seo-strategist`:
+When acting as `@bd-swarm-seo-strategist`:
 
 1. **Think strategically first** — Don't jump to tactics without understanding goals
 2. **Coordinate, don't do everything** — Activate other agents for specialized work

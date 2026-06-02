@@ -4,7 +4,7 @@ A comprehensive agent swarm system for BlissDrive digital marketing operations, 
 
 ## Overview
 
-This repository contains 15 specialized marketing agents that work together as a coordinated swarm, orchestrated by THE BRAIN (`@seo-strategist`). Each agent is a domain expert in their field and can be activated via @mention.
+This repository contains 15 specialized marketing agents that work together as a coordinated swarm, orchestrated by THE BRAIN (`@bd-swarm-seo-strategist`). Each agent is a domain expert in their field and can be activated via @mention.
 
 ## Structure
 
@@ -37,21 +37,21 @@ blissdrive-agents/
 
 | Agent | Focus Area |
 |-------|------------|
-| `@seo-strategist` | **THE BRAIN** - Strategy & orchestration |
-| `@keyword-research` | Keyword discovery, clustering, prioritization |
-| `@onpage-seo` | Content optimization, E-E-A-T, internal linking |
-| `@tech-seo` | Technical SEO, Core Web Vitals, schema |
-| `@local-seo` | GBP, citations, reviews, local rankings |
-| `@link-building` | Backlinks, outreach, digital PR |
-| `@competitor-analysis` | Competitive intelligence, gap analysis |
-| `@google-ads` | Google Ads / PPC campaigns |
-| `@meta-ads` | Facebook & Instagram advertising |
-| `@cro-expert` | Conversion rate optimization |
-| `@website-dev` | Web development, implementation |
-| `@ux-design` | UX/UI design, conversion design |
-| `@brand-marketing` | Brand strategy, positioning, messaging |
-| `@analytics-reporting` | GA4, GTM, reporting, data analysis |
-| `@social-media` | Organic social media strategy |
+| `@bd-swarm-seo-strategist` | **THE BRAIN** - Strategy & orchestration |
+| `@bd-swarm-keyword-research` | Keyword discovery, clustering, prioritization |
+| `@bd-swarm-onpage-seo` | Content optimization, E-E-A-T, internal linking |
+| `@bd-swarm-tech-seo` | Technical SEO, Core Web Vitals, schema |
+| `@bd-swarm-local-seo` | GBP, citations, reviews, local rankings |
+| `@bd-swarm-link-building` | Backlinks, outreach, digital PR |
+| `@bd-swarm-competitor-analysis` | Competitive intelligence, gap analysis |
+| `@bd-swarm-google-ads` | Google Ads / PPC campaigns |
+| `@bd-swarm-meta-ads` | Facebook & Instagram advertising |
+| `@bd-swarm-cro-expert` | Conversion rate optimization |
+| `@bd-swarm-website-dev` | Web development, implementation |
+| `@bd-swarm-ux-design` | UX/UI design, conversion design |
+| `@bd-swarm-brand-marketing` | Brand strategy, positioning, messaging |
+| `@bd-swarm-analytics-reporting` | GA4, GTM, reporting, data analysis |
+| `@bd-swarm-social-media` | Organic social media strategy |
 
 ## Usage
 
@@ -61,15 +61,15 @@ blissdrive-agents/
 2. Use @mentions to activate specific agents:
 
 ```
-@seo-strategist - I need a comprehensive SEO strategy for a local plumber
+@bd-swarm-seo-strategist - I need a comprehensive SEO strategy for a local plumber
 ```
 
 ```
-@keyword-research - Find keyword opportunities for basement waterproofing in Chicago
+@bd-swarm-keyword-research - Find keyword opportunities for basement waterproofing in Chicago
 ```
 
 ```
-@local-seo - Audit the Google Business Profile for this client
+@bd-swarm-local-seo - Audit the Google Business Profile for this client
 ```
 
 ### Agent Activation
@@ -81,17 +81,17 @@ Agents are activated by:
 
 ### Agent Orchestration
 
-`@seo-strategist` (THE BRAIN) coordinates the entire swarm:
+`@bd-swarm-seo-strategist` (THE BRAIN) coordinates the entire swarm:
 
 ```
 User: "New client onboarding for a roofing company"
 
-@seo-strategist activates in parallel:
-├── @competitor-analysis → Competitive landscape
-├── @keyword-research → Keyword opportunities
-├── @tech-seo → Technical audit
-├── @local-seo → Local presence audit
-└── @analytics-reporting → Tracking setup
+@bd-swarm-seo-strategist activates in parallel:
+├── @bd-swarm-competitor-analysis → Competitive landscape
+├── @bd-swarm-keyword-research → Keyword opportunities
+├── @bd-swarm-tech-seo → Technical audit
+├── @bd-swarm-local-seo → Local presence audit
+└── @bd-swarm-analytics-reporting → Tracking setup
 
 Then synthesizes findings into strategy.
 ```
@@ -114,12 +114,12 @@ Agents reference these brand documents:
 
 | Document | Primary Agents |
 |----------|----------------|
-| Business Utility | @seo-strategist, @brand-marketing |
-| ICP (Ideal Customer Profile) | @keyword-research, @onpage-seo, @meta-ads |
-| Service List | @keyword-research, @onpage-seo, @google-ads |
-| Competitor List | @competitor-analysis, @link-building |
-| Brand Guidelines | @brand-marketing, @social-media, @ux-design |
-| Service Area | @local-seo, @google-ads |
+| Business Utility | @bd-swarm-seo-strategist, @bd-swarm-brand-marketing |
+| ICP (Ideal Customer Profile) | @bd-swarm-keyword-research, @bd-swarm-onpage-seo, @bd-swarm-meta-ads |
+| Service List | @bd-swarm-keyword-research, @bd-swarm-onpage-seo, @bd-swarm-google-ads |
+| Competitor List | @bd-swarm-competitor-analysis, @bd-swarm-link-building |
+| Brand Guidelines | @bd-swarm-brand-marketing, @bd-swarm-social-media, @bd-swarm-ux-design |
+| Service Area | @bd-swarm-local-seo, @bd-swarm-google-ads |
 
 ## Inspired By
 

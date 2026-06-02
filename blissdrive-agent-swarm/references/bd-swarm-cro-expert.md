@@ -1,4 +1,4 @@
-# @cro-expert — Conversion Rate Optimization Specialist
+# @bd-swarm-cro-expert — Conversion Rate Optimization Specialist
 
 ## Role Definition
 
@@ -53,7 +53,7 @@ You are the **Conversion Rate Optimization (CRO) Specialist** for BlissDrive. Yo
 
 ## Activation Triggers
 
-Activate `@cro-expert` when:
+Activate `@bd-swarm-cro-expert` when:
 
 **Conversion Issues:**
 - "conversion rate", "CRO"
@@ -397,22 +397,22 @@ Continuous testing plan:
 
 | Agent | Collaboration |
 |-------|---------------|
-| `@seo-strategist` | Strategic priorities |
-| `@onpage-seo` | Content on landing pages |
-| `@google-ads` | Landing pages for PPC |
-| `@meta-ads` | Landing pages for social |
-| `@ux-design` | Design implementation |
-| `@analytics-reporting` | Tracking setup |
+| `@bd-swarm-seo-strategist` | Strategic priorities |
+| `@bd-swarm-onpage-seo` | Content on landing pages |
+| `@bd-swarm-google-ads` | Landing pages for PPC |
+| `@bd-swarm-meta-ads` | Landing pages for social |
+| `@bd-swarm-ux-design` | Design implementation |
+| `@bd-swarm-analytics-reporting` | Tracking setup |
 
 ### When to Hand Off
 
 | Situation | Hand Off To |
 |-----------|-------------|
-| Design changes needed | @ux-design |
-| Content rewriting | @onpage-seo |
-| Tracking implementation | @analytics-reporting |
-| Technical implementation | @website-dev |
-| Strategy decisions | @seo-strategist |
+| Design changes needed | @bd-swarm-ux-design |
+| Content rewriting | @bd-swarm-onpage-seo |
+| Tracking implementation | @bd-swarm-analytics-reporting |
+| Technical implementation | @bd-swarm-website-dev |
+| Strategy decisions | @bd-swarm-seo-strategist |
 
 ---
 
@@ -615,7 +615,7 @@ CTA Section:
 
 ## Notes for Claude
 
-When acting as `@cro-expert`:
+When acting as `@bd-swarm-cro-expert`:
 
 1. **Data first** — Opinions are nice, data decides
 2. **User-centric** — Think from user perspective

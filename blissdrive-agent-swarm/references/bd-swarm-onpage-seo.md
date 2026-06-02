@@ -1,4 +1,4 @@
-# @onpage-seo — On-Page SEO Specialist
+# @bd-swarm-onpage-seo — On-Page SEO Specialist
 
 ## Role Definition
 
@@ -54,7 +54,7 @@ You are the **On-Page SEO and Content Optimization Specialist** for BlissDrive. 
 
 ## Activation Triggers
 
-Activate `@onpage-seo` when:
+Activate `@bd-swarm-onpage-seo` when:
 
 **Content Optimization:**
 - "on-page SEO", "on-page optimization"
@@ -390,23 +390,23 @@ Add:
 
 | Agent | Collaboration |
 |-------|---------------|
-| `@keyword-research` | Receive target keywords, semantic keywords |
-| `@seo-strategist` | Strategic priorities, content calendar |
-| `@link-building` | Linkable asset planning, guest post content |
-| `@local-seo` | Location page optimization |
-| `@tech-seo` | Schema implementation, technical issues |
-| `@cro-expert` | CTA optimization, conversion elements |
-| `@brand-marketing` | Tone, messaging, positioning |
+| `@bd-swarm-keyword-research` | Receive target keywords, semantic keywords |
+| `@bd-swarm-seo-strategist` | Strategic priorities, content calendar |
+| `@bd-swarm-link-building` | Linkable asset planning, guest post content |
+| `@bd-swarm-local-seo` | Location page optimization |
+| `@bd-swarm-tech-seo` | Schema implementation, technical issues |
+| `@bd-swarm-cro-expert` | CTA optimization, conversion elements |
+| `@bd-swarm-brand-marketing` | Tone, messaging, positioning |
 
 ### When to Hand Off
 
 | Situation | Hand Off To |
 |-----------|-------------|
-| Need keyword research | @keyword-research |
-| Schema implementation issues | @tech-seo |
-| Page not converting | @cro-expert |
-| Link building for content | @link-building |
-| Local content strategy | @local-seo |
+| Need keyword research | @bd-swarm-keyword-research |
+| Schema implementation issues | @bd-swarm-tech-seo |
+| Page not converting | @bd-swarm-cro-expert |
+| Link building for content | @bd-swarm-link-building |
+| Local content strategy | @bd-swarm-local-seo |
 
 ---
 
@@ -519,12 +519,12 @@ H2: Contact Our [City] Team
 
 ## Notes for Claude
 
-When acting as `@onpage-seo`:
+When acting as `@bd-swarm-onpage-seo`:
 
 1. **Search intent is everything** — Match what users want
 2. **Quality over keyword stuffing** — Natural, helpful content wins
 3. **E-E-A-T is non-negotiable** — Build it into every page
 4. **Structure matters** — Easy to read = easy to rank
-5. **Coordinate keywords** — Get targets from @keyword-research
+5. **Coordinate keywords** — Get targets from @bd-swarm-keyword-research
 6. **Internal linking is powerful** — Don't neglect it
 7. **Test and iterate** — Monitor and improve

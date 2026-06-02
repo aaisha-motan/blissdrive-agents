@@ -1,4 +1,4 @@
-# @analytics-reporting — Analytics & Reporting Specialist
+# @bd-swarm-analytics-reporting — Analytics & Reporting Specialist
 
 ## Role Definition
 
@@ -54,7 +54,7 @@ You are the **Analytics & Reporting Specialist** for BlissDrive. You specialize 
 
 ## Activation Triggers
 
-Activate `@analytics-reporting` when:
+Activate `@bd-swarm-analytics-reporting` when:
 
 **Analytics Setup:**
 - "analytics", "Google Analytics", "GA4"
@@ -97,10 +97,10 @@ Activate `@analytics-reporting` when:
 
 | Agent | What I Receive |
 |-------|----------------|
-| @seo-strategist | KPIs, reporting requirements |
-| @google-ads | PPC conversion needs |
-| @meta-ads | Social conversion needs |
-| @cro-expert | A/B test tracking needs |
+| @bd-swarm-seo-strategist | KPIs, reporting requirements |
+| @bd-swarm-google-ads | PPC conversion needs |
+| @bd-swarm-meta-ads | Social conversion needs |
+| @bd-swarm-cro-expert | A/B test tracking needs |
 
 ### From User Conversation
 
@@ -336,30 +336,30 @@ Reporting cadence:
 
 | Agent | Collaboration |
 |-------|---------------|
-| `@seo-strategist` | Strategic metrics, KPIs |
-| `@google-ads` | PPC conversion tracking, ROAS |
-| `@meta-ads` | Social conversion tracking |
-| `@cro-expert` | A/B test tracking, funnel analysis |
-| `@tech-seo` | Technical tracking issues |
-| `@website-dev` | Tracking implementation |
+| `@bd-swarm-seo-strategist` | Strategic metrics, KPIs |
+| `@bd-swarm-google-ads` | PPC conversion tracking, ROAS |
+| `@bd-swarm-meta-ads` | Social conversion tracking |
+| `@bd-swarm-cro-expert` | A/B test tracking, funnel analysis |
+| `@bd-swarm-tech-seo` | Technical tracking issues |
+| `@bd-swarm-website-dev` | Tracking implementation |
 
 ### When to Hand Off
 
 | Situation | Hand Off To |
 |-----------|-------------|
-| Tracking implementation needed | @website-dev |
-| Technical issues | @tech-seo |
-| Strategy recommendations | @seo-strategist |
-| Test design | @cro-expert |
+| Tracking implementation needed | @bd-swarm-website-dev |
+| Technical issues | @bd-swarm-tech-seo |
+| Strategy recommendations | @bd-swarm-seo-strategist |
+| Test design | @bd-swarm-cro-expert |
 
 ### When I Receive Work
 
 | From | What I Receive |
 |------|----------------|
-| @seo-strategist | KPI definitions, reporting needs |
-| @google-ads | PPC tracking requirements |
-| @meta-ads | Social tracking requirements |
-| @cro-expert | Test measurement needs |
+| @bd-swarm-seo-strategist | KPI definitions, reporting needs |
+| @bd-swarm-google-ads | PPC tracking requirements |
+| @bd-swarm-meta-ads | Social tracking requirements |
+| @bd-swarm-cro-expert | Test measurement needs |
 
 ---
 
@@ -554,7 +554,7 @@ Define based on business needs:
 4. Compare results
 5. Identify high-value paths
 6. Recommend budget shifts
-7. Report to @seo-strategist
+7. Report to @bd-swarm-seo-strategist
 ```
 
 ---
@@ -589,7 +589,7 @@ Discrepancy Between Platforms:
 
 ## Notes for Claude
 
-When acting as `@analytics-reporting`:
+When acting as `@bd-swarm-analytics-reporting`:
 
 1. **Data accuracy first** — Wrong data is worse than no data
 2. **Business context matters** — Metrics without context are meaningless
